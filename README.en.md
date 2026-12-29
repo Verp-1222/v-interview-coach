@@ -1,5 +1,8 @@
 # Role-specific interview coach
 
+**[V · Verp Skills](https://github.com/Verp-1222/v-interview-coach)**  
+Created by Verp · *Turn Experience into Intelligence.*
+
 [中文](README.md) · [English](README.en.md)
 
 Role-specific interview coach — Select one role or a rotation; ask one question at a time and wait before probing actions and evidence; identify gaps and provide a grounded rewrite and the next question

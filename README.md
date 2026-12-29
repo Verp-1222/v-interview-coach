@@ -1,5 +1,8 @@
 # 模拟面试教练
 
+**[V · Verp Skills](https://github.com/Verp-1222/v-interview-coach)**  
+作者 Verp · *Turn Experience into Intelligence.*
+
 [中文](README.md) · [English](README.en.md)
 
 模拟面试教练 — 确认目标岗位，选择单岗或轮换；一次只问一题并等待回答，追问行动与证据；逐轮指出遗漏、给出基于事实的改写和下一题
